@@ -1,0 +1,8 @@
+name: "workbook_reconciliation"
+title: "Workbook Reconciliation"
+description: "Fill a user template, consolidate many workbooks or several application and return categories into one summary, match material and status data between tables to judge which work is ready and label why the rest is blocked, record reported events in a working ledger, make a slow workbook open without recalculating by freezing heavy formulas to values, place finished files on the PC without overwriting newer work, or explain exactly which step is blocked when workbook work cannot proceed, so every sheet is read, summary and detail reconcile, existing values and formulas survive, and each revision is delivered as a new version."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

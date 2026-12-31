@@ -1,0 +1,8 @@
+name: "windows_exe_delivery"
+title: "Windows EXE Delivery"
+description: "Build or modify a small Windows desktop app or web tool, simplify an admin backend, diagnose a page that renders unstyled in one browser, verify its content and interface actually work, show folder paths, progress and output location in a file processing tool, give the project one version number shown in the app, changelog and manual, keep it under the git arrangement the user chose, deploy through the local copy the user reviews, add local no screenshot activity recording for weekly summaries, build the EXE and deliver a package the user can actually open on their PC."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

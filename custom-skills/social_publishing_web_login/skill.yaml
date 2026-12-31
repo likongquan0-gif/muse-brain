@@ -1,0 +1,11 @@
+name: "social_publishing_web_login"
+title: "Social Publishing Web Login"
+description: "Amendment to social_publishing for publishing through a network website when no connector covers it, so sign-in effort is stated honestly and a phone fallback is ready before login stalls."
+category: "Business"
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active

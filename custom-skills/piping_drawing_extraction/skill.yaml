@@ -1,0 +1,8 @@
+name: "piping_drawing_extraction"
+title: "Piping Drawing Extraction"
+description: "Extract every interface from piping isometric drawings with the material and item code on both sides, divide spools at field, flange and threaded boundaries, cross-check linked drawings, weigh a spool from its pieces, match spool status, welding database and material applications to find constructible joints, report one drawing's material status and what blocks building it, divide remaining spools and supports by unit, audit drawing supports with no database joint, check an uploaded support list against yard material, make support, spool and straight pipe application sheets from the yard ledger and latest drawing material table, check material returns, and build flange bolt torque tables from the project procedure."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
